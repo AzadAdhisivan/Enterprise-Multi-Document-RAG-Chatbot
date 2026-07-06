@@ -5,3 +5,5 @@ uploaded_files/
 __pycache__/
 *.pyc
 .env
+zip_check/
+logs/
